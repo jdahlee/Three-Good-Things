@@ -74,7 +74,7 @@ const Home = () => {
       </section>
 
       <button
-        className="mt-6 px-6 py-3 bg-blue-700 text-white rounded-lg hover:bg-blue-600 transition"
+        className={`${styles.button} mt-6`}
         onClick={handleLogClick}
       >
         Log Three Good Things
